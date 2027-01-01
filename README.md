@@ -16,7 +16,7 @@
 
 ## 下载
 
-到 **[Releases](../../releases/latest)** 下载 `赛博上香.exe`（Windows 10 / 11 x64，约 36.8 MB，单文件、免安装、无需 Python）。双击即可运行，不会请求管理员权限，也不联网。
+到 **[Releases](../../releases/latest)** 下载 `CyberIncense-v1.0.0-Windows-x64.exe`（Windows 10 / 11 x64，约 36.8 MB，单文件、免安装、无需 Python）。双击即可运行，不会请求管理员权限，也不联网。
 
 > 喜欢的话点个 Star，或者给电脑上三炷香。🙏
 
@@ -86,7 +86,8 @@
 ## 从源码运行
 
 ```powershell
-cd 赛博上香
+git clone https://github.com/HeSheng114514/cyber-incense.git
+cd cyber-incense
 python -m pip install PyQt5==5.15.13
 python main.py
 ```
@@ -111,7 +112,7 @@ python -X utf8 -m unittest discover -s tests -v
 python -X utf8 -m PyInstaller --noconfirm --clean "赛博上香.spec"
 ```
 
-产物位于 `dist/赛博上香.exe`。打包脚本在 `赛博上香.spec`，图标由 `python tools/make_icon.py` 生成。
+产物位于 `dist/赛博上香.exe`（发布到 GitHub Release 时使用 ASCII 文件名 `CyberIncense-v1.0.0-Windows-x64.exe`，文件内容相同）。打包脚本在 `赛博上香.spec`，图标由 `python tools/make_icon.py` 生成。
 
 ## 项目结构
 
