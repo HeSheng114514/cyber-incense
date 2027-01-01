@@ -1,0 +1,22 @@
+# Build outputs and caches — never publish binaries or bytecode
+build/
+dist/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Local editor / OS noise
+.idea/
+.vscode/
+*.swp
+*.bak
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Private upload log — lives in the workspace, must never be committed
+GitHub更新日志.md
